@@ -1,0 +1,35 @@
+{
+  "name": "databridgeai-mcp-client",
+  "version": "1.0.0",
+  "description": "MCP HTTP client for DataBridgeAI - connects Claude Desktop and other MCP-compatible applications to DataBridgeAI",
+  "main": "index.js",
+  "bin": {
+    "databridgeai-mcp-client": "./index.js"
+  },
+  "scripts": {
+    "test": "node index.js --test",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "databridgeai",
+    "claude",
+    "ai",
+    "http",
+    "bridge",
+    "client"
+  ],
+  "author": "DataBridgeAI Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/abdellahrami/databridgeai-mcp-client.git"
+  },
+  "bugs": {
+    "url": "https://github.com/abdellahrami/databridgeai-mcp-client/issues"
+  },
+  "homepage": "https://github.com/abdellahrami/databridgeai-mcp-client#readme"
+}
